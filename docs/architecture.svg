@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+  </marker>
+  <marker id="arrowAmber" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#b7791f"/>
+  </marker>
+  <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#c24141"/>
+  </marker>
+  <style>
+    .title{font:700 30px Arial,sans-serif;fill:#14213d}
+    .subtitle{font:14px Arial,sans-serif;fill:#64748b}
+    .section{font:700 15px Arial,sans-serif;fill:#253858;letter-spacing:1px}
+    .cardtitle{font:700 15px Arial,sans-serif;fill:#172b4d}
+    .body{font:12px Arial,sans-serif;fill:#334155}
+    .small{font:11px Arial,sans-serif;fill:#64748b}
+    .flow{stroke:#64748b;stroke-width:2.2;fill:none;marker-end:url(#arrow)}
+    .flow-amber{stroke:#b7791f;stroke-width:2;fill:none;stroke-dasharray:7 5;marker-end:url(#arrowAmber)}
+    .flow-red{stroke:#c24141;stroke-width:2;fill:none;stroke-dasharray:6 5;marker-end:url(#arrowRed)}
+  </style>
+</defs>
+<rect width="1600" height="1260" fill="#f6f8fc"/>
+<text x="60" y="56" class="title">Rental Business Analytics</text>
+<text x="60" y="82" class="subtitle">Solution architecture · Synthetic source data · Local analysis, reporting and scheduled analytics workflow</text>
+
+<!-- TOP: inputs and analysis interfaces -->
+<rect x="50" y="112" width="450" height="205" rx="18" fill="#eaf2ff" stroke="#99b7ea" stroke-width="1.6"/>
+<text x="78" y="148" class="section" fill="#28558a">SOURCE DATA</text>
+<text x="78" y="180" class="cardtitle">Synthetic rental-business dataset</text>
+<rect x="78" y="198" width="120" height="42" rx="9" fill="#fff" stroke="#c5d7f2"/>
+<rect x="215" y="198" width="120" height="42" rx="9" fill="#fff" stroke="#c5d7f2"/>
+<rect x="352" y="198" width="120" height="42" rx="9" fill="#fff" stroke="#c5d7f2"/>
+<text x="138" y="224" text-anchor="middle" class="body">Customers</text>
+<text x="275" y="224" text-anchor="middle" class="body">Rentals</text>
+<text x="412" y="224" text-anchor="middle" class="body">Payments</text>
+<text x="78" y="270" class="small">500 customers · 660 rentals · 2,155 payment attempts</text>
+<text x="78" y="291" class="small">Input records are synthetic, not real company data.</text>
+
+<rect x="575" y="112" width="450" height="205" rx="18" fill="#f4efff" stroke="#c7b4ee" stroke-width="1.6"/>
+<text x="603" y="148" class="section" fill="#6745a5">EXPLORATORY ANALYSIS</text>
+<text x="603" y="180" class="cardtitle">Jupyter notebooks</text>
+<text x="603" y="210" class="body">01 · Data profiling and validation</text>
+<text x="603" y="235" class="body">02 · Business analysis and segmentation</text>
+<text x="603" y="260" class="body">03 · Weekly demand forecast and holdout test</text>
+<text x="603" y="285" class="body">04 · KPI definitions and reporting analysis</text>
+
+<rect x="1100" y="112" width="450" height="205" rx="18" fill="#eaf9f6" stroke="#8ccdc1" stroke-width="1.6"/>
+<text x="1128" y="148" class="section" fill="#20766b">INTERACTIVE REPORTING</text>
+<text x="1128" y="180" class="cardtitle">Streamlit dashboard</text>
+<text x="1128" y="210" class="body">Weekly performance overview</text>
+<text x="1128" y="235" class="body">Customer-retention analysis page</text>
+<text x="1128" y="270" class="small">Reads Dashboard_Automation_Workflow/data/ directly.</text>
+<text x="1128" y="291" class="small">Separate from the scheduled pipeline's published outputs.</text>
+
+<path d="M500 214 H565" class="flow"/>
+<text x="532" y="199" text-anchor="middle" class="small">notebooks</text>
+<path d="M500 286 V340 H1325 V320" class="flow"/>
+<text x="930" y="331" text-anchor="middle" class="small">operational source copy</text>
+
+<!-- PIPELINE CONTAINER -->
+<rect x="50" y="365" width="1500" height="840" rx="22" fill="#f0f6ff" stroke="#a8c4e8" stroke-width="1.8"/>
+<text x="82" y="405" class="section">WEEKLY ANALYTICS PIPELINE</text>
+<text x="82" y="430" class="small">Manually refreshed local files and verified source-coverage metadata enter a controlled calculation and publication workflow.</text>
+
+<!-- row 1 -->
+<rect x="80" y="475" width="250" height="135" rx="14" fill="#fff" stroke="#c7d7ec" stroke-width="1.4"/>
+<text x="105" y="510" class="cardtitle">1 · Source readiness</text>
+<text x="105" y="540" class="body">Local source files</text>
+<text x="105" y="562" class="body">Verified coverage dates</text>
+<text x="105" y="586" class="small">Upstream landing remains manual</text>
+
+<rect x="375" y="475" width="250" height="135" rx="14" fill="#fff" stroke="#c7d7ec" stroke-width="1.4"/>
+<text x="400" y="510" class="cardtitle">2 · Schedule and trigger</text>
+<text x="400" y="540" class="body">Windows Task Scheduler</text>
+<text x="400" y="562" class="body">Monday · 08:00 local time</text>
+<text x="400" y="586" class="small">Interactive user session</text>
+
+<rect x="670" y="475" width="250" height="135" rx="14" fill="#fff" stroke="#c7d7ec" stroke-width="1.4"/>
+<text x="695" y="510" class="cardtitle">3 · Execution wrapper</text>
+<text x="695" y="540" class="body">PowerShell entry point</text>
+<text x="695" y="562" class="body">scheduler_runner.py</text>
+<text x="695" y="586" class="small">Timeout and run status handling</text>
+
+<rect x="965" y="475" width="250" height="135" rx="14" fill="#fff" stroke="#c7d7ec" stroke-width="1.4"/>
+<text x="990" y="510" class="cardtitle">4 · Ingest and validate</text>
+<text x="990" y="540" class="body">Schema, types and keys</text>
+<text x="990" y="562" class="body">Relationships and chronology</text>
+<text x="990" y="586" class="small">data_loader.py</text>
+
+<rect x="1260" y="475" width="250" height="135" rx="14" fill="#fff" stroke="#c7d7ec" stroke-width="1.4"/>
+<text x="1285" y="510" class="cardtitle">5 · KPI calculations</text>
+<text x="1285" y="540" class="body">Weekly business metrics</text>
+<text x="1285" y="562" class="body">Cohort and segment retention</text>
+<text x="1285" y="586" class="small">Deterministic Python modules</text>
+
+<path d="M330 542 H365" class="flow"/>
+<path d="M625 542 H660" class="flow"/>
+<path d="M920 542 H955" class="flow"/>
+<path d="M1215 542 H1250" class="flow"/>
+
+<!-- row 2, direction right to left -->
+<rect x="1260" y="710" width="250" height="135" rx="14" fill="#fff5e8" stroke="#e8ba72" stroke-width="1.6"/>
+<text x="1285" y="745" class="cardtitle">6 · QA release gate</text>
+<text x="1285" y="775" class="body">Severity-based quality checks</text>
+<text x="1285" y="797" class="body">Critical failures block release</text>
+<text x="1285" y="821" class="small">quality_checks.py</text>
+
+<rect x="965" y="710" width="250" height="135" rx="14" fill="#f6f0ff" stroke="#c4afe8" stroke-width="1.5"/>
+<text x="990" y="745" class="cardtitle">7 · Optional AI commentary</text>
+<text x="990" y="775" class="body">Validated aggregate metrics only</text>
+<text x="990" y="797" class="body">No KPI calculation authority</text>
+<text x="990" y="821" class="small">Live provider is not configured</text>
+
+<rect x="670" y="710" width="250" height="135" rx="14" fill="#eaf8ef" stroke="#96cda5" stroke-width="1.5"/>
+<text x="695" y="745" class="cardtitle">8 · Atomic publication</text>
+<text x="695" y="775" class="body">Run manifest and run identity</text>
+<text x="695" y="797" class="body">SHA-256 artifact integrity</text>
+<text x="695" y="821" class="small">publisher.py</text>
+
+<rect x="375" y="710" width="250" height="135" rx="14" fill="#eaf8ef" stroke="#96cda5" stroke-width="1.5"/>
+<text x="400" y="745" class="cardtitle">9 · Published artifacts</text>
+<text x="400" y="775" class="body">Weekly KPI and retention outputs</text>
+<text x="400" y="797" class="body">QA reports and summary files</text>
+<text x="400" y="821" class="small">outputs/runs/ · outputs/published/</text>
+
+<path d="M1385 610 V700" class="flow"/>
+<path d="M1260 777 H1225" class="flow"/>
+<path d="M965 777 H930" class="flow"/>
+<path d="M670 777 H635" class="flow"/>
+
+<!-- QA blocked branch -->
+<rect x="1260" y="870" width="250" height="90" rx="14" fill="#fff0f0" stroke="#dfa1a1" stroke-width="1.5"/>
+<text x="1285" y="904" class="cardtitle" fill="#8b3434">Release blocked</text>
+<text x="1285" y="927" class="body">Critical failure → diagnostics retained</text>
+<text x="1285" y="947" class="small">No approved publication</text>
+<path d="M1385 845 V860" class="flow-red"/>
+
+<!-- Tests and implementation boundary -->
+<rect x="80" y="990" width="660" height="95" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="105" y="1025" class="cardtitle">Automated test suite</text>
+<text x="105" y="1050" class="body">68 tests passed in this package audit · ingestion · calculations · QA · retention · pipeline · publisher · scheduler</text>
+
+<rect x="775" y="990" width="735" height="95" rx="14" fill="#fff9e8" stroke="#e7c66b" stroke-width="1.3"/>
+<text x="800" y="1025" class="cardtitle">Current implementation boundaries</text>
+<text x="800" y="1050" class="body">Manual source landing · Dashboard not connected to published outputs · no live AI provider or notifications · no unattended cloud deployment</text>
+
+<text x="60" y="1165" class="small">Interpretation: dashboard and scheduled pipeline are separate execution paths. The dashed source/coverage responsibilities are manual; arrows show implemented data movement only.</text>
+</svg>

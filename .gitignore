@@ -1,0 +1,21 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Notebook-generated local exports
+NoteBooks/date_audit_output/
+
+# Runtime artifacts
+Dashboard_Automation_Workflow/logs/
+Dashboard_Automation_Workflow/outputs/
+Dashboard_Automation_Workflow/.streamlit/secrets.toml
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

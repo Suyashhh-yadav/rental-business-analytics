@@ -1,0 +1,50 @@
+{
+  "project_name": "Rental Business Analytics",
+  "repository_slug": "rental-business-analytics",
+  "dataset_disclosure": "Synthetic data representing a fictional rental business; not real customer or company operating data.",
+  "source_snapshot": {
+    "customers": 500,
+    "rentals": 660,
+    "payments": 2155,
+    "coverage_through": "2026-11-15"
+  },
+  "included": [
+    "Four Jupyter analysis notebooks",
+    "Synthetic source datasets and dashboard input copy",
+    "Streamlit weekly overview and retention page",
+    "Reusable KPI, retention, data-loader and quality-check modules",
+    "Weekly pipeline, publisher, scheduler and guarded AI-commentary interface",
+    "Eight pytest modules",
+    "Operations runbook",
+    "README, case study, metric definitions and architecture diagrams",
+    "Three regenerated aggregate chart assets"
+  ],
+  "excluded": [
+    "Original hiring brief and submitted assessment report",
+    "Generated run outputs, publication histories and operational logs",
+    "Python bytecode, pytest cache, Jupyter checkpoints and temporary files",
+    "Machine-specific absolute file paths"
+  ],
+  "sanitization": [
+    "Company-specific branding removed from code, dashboard labels and docs",
+    "Notebook output containing a local Windows user path redacted",
+    "Oversized inline Plotly JavaScript output removed from the KPI notebook; source cell retained",
+    "No credentials or API tokens detected in checked source files"
+  ],
+  "validation": {
+    "pytest": "68 passed",
+    "notebook_json": "4 notebooks parsed successfully",
+    "python_compile": "all included .py files compiled successfully",
+    "dataset_file_copies": "root Data and dashboard_pipeline/data match byte-for-byte",
+    "dashboard_pipeline_data_test_snapshot": "retained as isolated test fixture; not identical by design",
+    "public_name_scan": "no original company name found in checked text/code/notebook outputs"
+  },
+  "implementation_boundaries": [
+    "Input data landing and source-completeness updates are manual",
+    "Streamlit dashboard reads local files independently of outputs/published",
+    "Live external AI provider is not configured",
+    "Email/Teams notifications are not configured",
+    "Windows scheduler runs in an interactive user session",
+    "No unattended cloud deployment"
+  ]
+}

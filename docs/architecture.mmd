@@ -1,0 +1,34 @@
+flowchart LR
+    data["Synthetic source data<br/>customers · rentals · payments<br/>500 · 660 · 2,155 rows"]
+    data --> nb["Jupyter notebooks<br/>01 Profiling<br/>02 Business analysis<br/>03 Forecasting<br/>04 KPI analysis"]
+    data --> app["Streamlit dashboard<br/>Weekly performance<br/>Retention analysis<br/><i>Reads local source files directly</i>"]
+
+    subgraph pipeline["WEEKLY ANALYTICS PIPELINE"]
+      ready["Manual source refresh<br/>Verified coverage metadata"]
+      task["Windows Task Scheduler<br/>Monday 08:00 · interactive session"]
+      ps["PowerShell entry point<br/>scheduler_runner.py"]
+      load["Load & validate<br/>schema · keys · dates · relationships"]
+      calc["Deterministic calculations<br/>weekly KPIs · retention"]
+      qa{"QA release gate"}
+      block["Release blocked<br/>Critical findings retained"]
+      ai["Optional AI commentary<br/>validated aggregates only<br/>live provider not configured"]
+      pub["Atomic publisher<br/>manifest · SHA-256"]
+      out["outputs/runs<br/>outputs/published"]
+      ready --> task --> ps --> load --> calc --> qa
+      qa -- critical failure --> block
+      qa -- pass --> ai --> pub --> out
+    end
+
+    data -. local source copy .-> ready
+
+    tests["Pytest suite<br/>68 tests passed in this package audit"]:::test
+    tests -. verifies .-> load
+    tests -. verifies .-> calc
+    tests -. verifies .-> qa
+    tests -. verifies .-> pub
+
+    boundary["Current boundaries<br/>Manual source landing · dashboard not connected to published output<br/>No live AI provider, notifications or unattended cloud deployment"]:::note
+    app -. separate path .-> boundary
+
+    classDef test fill:#F8FAFC,stroke:#94A3B8,color:#334155
+    classDef note fill:#FFF9E8,stroke:#E7C66B,color:#70551A
