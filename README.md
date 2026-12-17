@@ -25,8 +25,6 @@ The project starts with three relational source files and develops them into exp
 
 See [`CASE_STUDY.md`](CASE_STUDY.md) for the business questions, interpretation, recommendations and limitations.
 
-For step-by-step instructions to create the public GitHub repository, see [`PUBLISHING_STEPS.md`](PUBLISHING_STEPS.md).
-
 ## Repository structure
 
 ```text
